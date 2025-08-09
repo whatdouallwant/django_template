@@ -69,4 +69,3 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-Після цього ви зможете отримати доступ до свого проєкту за адресою `http://127.0.0.1:8000`.
